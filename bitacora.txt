@@ -14,3 +14,10 @@
  (06)   Desplazarse a RamaA
  (07)   Editar direccion.txt
  (08)   Guardar cambios en repo
+ (09)   Desplazarse a RamaB
+ (10)   Editar direccion.txt. Corregir provincia
+ (11)   Guardar repo
+ (12)   Volver a rama master
+ (13)   Fusionar RamaA -> Master     Mediante FastForward
+ (14)   Fusionar RamaB -> Master     Recursiva con conflictos en dirección y en bitacora
+ (15)   Guardar repo
