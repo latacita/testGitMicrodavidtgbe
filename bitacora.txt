@@ -9,3 +9,8 @@
  (01)   Clonar repositorio
  (02)   Editar bitacora.txt
  (03)   Guardar cambios en repo
+ (04)   Crear RamaA
+ (05)   Crear RamaB
+ (06)   Desplazarse a RamaA
+ (07)   Editar direccion.txt
+ (08)   Guardar cambios en repo
