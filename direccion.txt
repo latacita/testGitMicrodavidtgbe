@@ -1,11 +1,5 @@
 Facultad de Ciencias
 
-<<<<<<< HEAD
-Dirección: Avda. de Los Castros 48
-CP: 39005
-Provincia: Santander
-=======
 Dirección: Avda. de Los Castros 48, Santander
-CP: 39005
 Provincia: Cantabria
->>>>>>> RamaB
+CP: 39005

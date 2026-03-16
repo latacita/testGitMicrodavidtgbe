@@ -21,3 +21,8 @@
  (13)   Fusionar RamaA -> Master     Mediante FastForward
  (14)   Fusionar RamaB -> Master     Recursiva con conflictos en dirección y en bitacora
  (15)   Guardar repo
+ (16)   Crear RamaC
+ (17)   Desplazarse a RamaC
+ (18)   Añado CP a direccion.txt     Ya lo tenia creado. Lo cambio de línea y lo pongo al final del fichero.
+ (19)   Crear RamaD, subira y sincronizarla en el remoto
+ (20)   Editar calificacion.txt
