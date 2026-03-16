@@ -9,3 +9,6 @@
  (01)   Clonar repositorio
  (02)   Editar bitacora.txt
  (03)   Guardar cambios en repo
+ (09)   Desplazarse a RamaB
+ (10)   Editar direccion.txt. Corregir provincia
+ (11)   Guardar repo
